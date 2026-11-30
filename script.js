@@ -299,6 +299,18 @@ const EVENTS = [
     link: "https://line.me/R/ti/p/@497ljhlr",
     regularOpen: true,
   },
+  {
+    date: "2027-01-19",
+    title: "Half & First Birthday Day（1歳・6ヶ月の記念日イベント）",
+    calLabel: "バースデー会",
+    hosts: [
+      { name: "とがみ はるか", insta: HOST_INSTA["とがみ はるか"] },
+      { name: "いでさわ まりこ", insta: HOST_INSTA["いでさわ まりこ"] },
+    ],
+    time: "10:00〜11:30 1歳の記念日／13:00〜14:30 6ヶ月の記念日",
+    link: "https://half-first-birthday-lp.pages.dev",
+    regularOpen: false,
+  },
 ];
 // イベントの小さなアイコン（名前から自動で選ぶ。EVENTS に icon: "🎄" と書けばそちらが優先）
 function eventIcon(e) {
