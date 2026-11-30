@@ -244,6 +244,16 @@ const EVENTS = [
     regularOpen: true,
   },
   {
+    date: "2026-12-15",
+    title: "ホワイトクリスマス撮影会",
+    calLabel: "撮影会",
+    icon: "🎄",
+    hosts: [{ name: "suzu（フォトグラファー）", insta: HOST_INSTA["suzu"] }],
+    time: "",
+    link: HOST_INSTA["suzu"],
+    regularOpen: false,
+  },
+  {
     date: "2026-12-03",
     title: "米粉おやつとデカフェのペアリング体験会（デカフェのmariさんとコラボ）",
     calLabel: "ペアリング",
